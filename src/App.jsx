@@ -14,7 +14,7 @@ import AdminDashboard from './components/AdminDashboard'
 function App() {
   return (
     <AuthProvider>
-      <Router basename="/NewFolio">
+      <Router>
         <div className="min-h-screen bg-dark-900 text-white">
           <Routes>
             <Route path="/admin" element={<AdminDashboard />} />
